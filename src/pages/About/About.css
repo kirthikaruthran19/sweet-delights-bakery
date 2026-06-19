@@ -1,0 +1,548 @@
+/* ======================
+   ABOUT HERO
+====================== */
+
+.about-hero {
+  background: #fff7f5;
+  padding: 80px 8%;
+}
+
+.about-container {
+  max-width: 1400px;
+  margin: auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 80px;
+}
+
+.about-left {
+  flex: 1;
+}
+
+.story-badge {
+  display: inline-block;
+  background: #f5e8dc;
+  color: #574444;
+
+  padding: 10px 18px;
+  border-radius: 30px;
+
+  font-size: 1rem;
+  margin-bottom: 30px;
+}
+
+.about-left h1 {
+  font-size: 40px;
+  line-height: 1.05;
+  color: #3a2f33;
+  font-weight: 500;
+  margin-bottom: 35px;
+}
+
+.about-left p {
+  font-size: 20px;
+  line-height: 1.8;
+  color: #866f6f;
+  margin-bottom: 28px;
+}
+
+.about-right {
+  flex: 1;
+}
+
+.about-right img {
+  width: 100%;
+  border-radius: 15px;
+  object-fit: cover;
+  display: block;
+}
+
+/* ======================
+   LAPTOP
+====================== */
+
+@media (max-width: 1200px) {
+
+  .about-left h1 {
+    font-size: 4rem;
+  }
+
+  .about-left p {
+    font-size: 1.3rem;
+  }
+}
+
+/* ======================
+   TABLET
+====================== */
+
+@media (max-width: 992px) {
+
+  .about-container {
+    flex-direction: column;
+  }
+
+  .about-left {
+    text-align: center;
+  }
+
+  .about-left h1 {
+    font-size: 3.5rem;
+  }
+
+  .story-badge {
+    margin-bottom: 25px;
+  }
+}
+
+/* ======================
+   MOBILE
+====================== */
+
+@media (max-width: 768px) {
+
+  .about-hero {
+    padding: 60px 20px;
+  }
+
+  .about-left h1 {
+    font-size: 2.5rem;
+  }
+
+  .about-left p {
+    font-size: 1rem;
+    line-height: 1.8;
+  }
+
+  .story-badge {
+    font-size: 0.9rem;
+  }
+}
+
+/* ==========================
+   VALUES SECTION
+========================== */
+
+.values-section {
+    background: #f8efe7;
+    padding: 100px 8%;
+}
+
+.values-header {
+    text-align: center;
+    max-width: 900px;
+    margin: 0 auto 70px;
+}
+
+.values-header h2 {
+    font-size: 40px;
+    color: #3a2f33;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+.values-header p {
+    font-size: 20px;
+    line-height: 1.8;
+    color: #7f6868;
+}
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+}
+
+.value-card {
+    background: #ffffff;
+    border: 1px solid #e6dcdc;
+    border-radius: 12px;
+    padding: 50px 35px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.value-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+.value-icon {
+    width: 80px;
+    height: 80px;
+    background: #f4bfd3;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: 0 auto 30px;
+}
+
+.value-icon svg {
+    font-size: 30px;
+    color: #3a2f33;
+}
+
+.value-card h3 {
+    font-size: 25px;
+    color: #3a2f33;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+.value-card p {
+    font-size: 18px;
+    line-height: 1.5;
+    color: #8a7070;
+}
+
+/* ==========================
+   LAPTOP
+========================== */
+
+@media (max-width: 1200px) {
+
+    .values-header h2 {
+        font-size: 3.2rem;
+    }
+
+    .value-card h3 {
+        font-size: 1.7rem;
+    }
+
+    .value-card p {
+        font-size: 1.1rem;
+    }
+}
+
+/* ==========================
+   TABLET
+========================== */
+
+@media (max-width: 992px) {
+
+    .values-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* ==========================
+   MOBILE TABLET
+========================== */
+
+@media (max-width: 768px) {
+
+    .values-section {
+        padding: 70px 5%;
+    }
+
+    .values-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .values-header h2 {
+        font-size: 2.5rem;
+    }
+
+    .values-header p {
+        font-size: 1.1rem;
+    }
+
+    .value-card {
+        padding: 40px 25px;
+    }
+
+    .value-card h3 {
+        font-size: 1.5rem;
+    }
+
+    .value-card p {
+        font-size: 1rem;
+    }
+}
+
+/* ==========================
+   SMALL MOBILE
+========================== */
+
+@media (max-width: 480px) {
+
+    .values-header h2 {
+        font-size: 2rem;
+    }
+
+    .value-icon {
+        width: 65px;
+        height: 65px;
+    }
+
+    .value-icon svg {
+        font-size: 1.8rem;
+    }
+
+    .value-card h3 {
+        font-size: 1.3rem;
+    }
+}
+
+/* ==========================
+   TEAM SECTION
+========================== */
+
+.team-section {
+  background: #f8f3f3;
+  padding: 100px 8%;
+}
+
+.team-header {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.team-header h2 {
+  font-size: 40px;
+  color: #3a2f33;
+  margin-bottom: 25px;
+  font-weight: 600;
+}
+
+.team-header p {
+  font-size: 20px;
+  color: #8a7070;
+  max-width: 800px;
+  margin: auto;
+  line-height: 1.8;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 50px;
+}
+
+.team-card {
+  text-align: center;
+}
+
+.team-image {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  object-fit: cover;
+
+  border: 5px solid #f2e8db;
+
+  margin-bottom: 30px;
+
+  transition: 0.4s ease;
+}
+
+.team-card:hover .team-image {
+  transform: scale(1.05);
+}
+
+.team-card h3 {
+  font-size: 20px;
+  color: #3a2f33;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+.team-card span {
+  display: block;
+  color: #f1abc6;
+  font-size: 1.3rem;
+  font-weight: 500;
+  margin-bottom: 25px;
+}
+
+.team-card p {
+  color: #8a7070;
+  font-size: 20px;
+  line-height: 1.8;
+}
+
+/* ==========================
+   LAPTOP
+========================== */
+
+@media (max-width: 1200px) {
+
+  .team-header h2 {
+    font-size: 3.2rem;
+  }
+
+  .team-card h3 {
+    font-size: 1.7rem;
+  }
+
+  .team-card p {
+    font-size: 1.1rem;
+  }
+}
+
+/* ==========================
+   TABLET
+========================== */
+
+@media (max-width: 992px) {
+
+  .team-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ==========================
+   MOBILE TABLET
+========================== */
+
+@media (max-width: 768px) {
+
+  .team-section {
+    padding: 70px 5%;
+  }
+
+  .team-grid {
+    grid-template-columns: 1fr;
+    gap: 60px;
+  }
+
+  .team-header h2 {
+    font-size: 2.5rem;
+  }
+
+  .team-header p {
+    font-size: 1.1rem;
+  }
+
+  .team-image {
+    width: 180px;
+    height: 180px;
+  }
+
+  .team-card h3 {
+    font-size: 1.5rem;
+  }
+
+  .team-card span {
+    font-size: 1.1rem;
+  }
+
+  .team-card p {
+    font-size: 1rem;
+  }
+}
+
+/* ==========================
+   SMALL MOBILE
+========================== */
+
+@media (max-width: 480px) {
+
+  .team-header h2 {
+    font-size: 2rem;
+  }
+
+  .team-image {
+    width: 160px;
+    height: 160px;
+  }
+}
+
+/* ==========================
+   CTA SECTION
+========================== */
+
+.about-cta {
+    background: #f8f3f3;
+    padding: 110px 8%;
+}
+
+.about-cta-card {
+    max-width: 1400px;
+    margin: auto;
+    background: #e7b2c6;
+    border-radius: 12px;
+    padding: 90px 40px;
+    text-align: center;
+}
+
+.about-cta-card h2 {
+    font-size: 40px;
+    color: #3a2f33;
+    margin-bottom: 30px;
+    font-weight: 500;
+}
+
+.about-cta-card p {
+    max-width: 850px;
+    margin: 0 auto 40px;
+    font-size: 20px;
+    line-height: 1.8;
+    color: #4f4347;
+}
+
+.cta-btn {
+    background: #fff;
+    border: none;
+    border-radius: 10px;
+    padding: 18px 40px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #3a2f33;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.cta-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.12);
+}
+
+/* Tablet */
+
+@media (max-width: 768px) {
+
+    .about-cta {
+        padding: 60px 20px;
+    }
+
+    .about-cta-card {
+        padding: 60px 25px;
+    }
+
+    .about-cta-card h2 {
+        font-size: 2.5rem;
+    }
+
+    .about-cta-card p {
+        font-size: 1.1rem;
+    }
+
+    .cta-btn {
+        width: 100%;
+        max-width: 320px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 480px) {
+
+    .about-cta-card h2 {
+        font-size: 2rem;
+    }
+
+    .about-cta-card p {
+        font-size: 1rem;
+    }
+
+    .cta-btn {
+        font-size: 1rem;
+        padding: 15px 20px;
+    }
+}

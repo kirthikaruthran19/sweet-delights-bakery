@@ -1,0 +1,106 @@
+/* ==========================
+   FOOTER
+========================== */
+
+.footer {
+  background: #f8f3f3;
+  padding: 80px 20px;
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: auto;
+  text-align: center;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.footer-icon {
+  font-size: 50px;
+  color: #f0a9c4;
+}
+
+.footer-logo h3 {
+  font-size: 30px;
+  font-weight: 700;
+  color: #3b3034;
+}
+
+.footer-tagline {
+  font-size: 20px;
+  color: #8f7676;
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+.footer-copyright {
+  font-size: 20px;
+  color: #8f7676;
+}
+
+/* ==========================
+   TABLET
+========================== */
+
+@media (max-width: 768px) {
+
+  .footer {
+    padding: 60px 20px;
+  }
+
+  .footer-logo h3 {
+    font-size: 1.8rem;
+  }
+
+  .footer-icon {
+    font-size: 1.7rem;
+  }
+
+  .footer-tagline {
+    font-size: 1.15rem;
+  }
+
+  .footer-copyright {
+    font-size: 1rem;
+  }
+}
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media (max-width: 480px) {
+
+  .footer {
+    padding: 50px 15px;
+  }
+
+  .footer-logo {
+    gap: 8px;
+    margin-bottom: 20px;
+  }
+
+  .footer-logo h3 {
+    font-size: 1.4rem;
+  }
+
+  .footer-icon {
+    font-size: 1.4rem;
+  }
+
+  .footer-tagline {
+    font-size: 0.95rem;
+    margin-bottom: 25px;
+  }
+
+  .footer-copyright {
+    font-size: 0.85rem;
+    line-height: 1.5;
+  }
+}

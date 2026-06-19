@@ -1,0 +1,155 @@
+/* ==========================
+   TESTIMONIALS
+========================== */
+
+.testimonials-section {
+  background: #fff7f5;
+  padding: 90px 8%;
+}
+
+.testimonials-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.testimonials-container h2 {
+  text-align: center;
+  font-size: 40px;
+  font-weight: 600;
+  color: #3a2e33;
+  margin-bottom: 70px;
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 35px;
+}
+
+.testimonial-card {
+  background: #ffffff;
+  border: 1px solid #e5dddd;
+  border-radius: 12px;
+  padding: 40px;
+  transition: 0.3s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.08);
+}
+
+.stars {
+  color: #f6b400;
+  font-size: 2rem;
+  margin-bottom: 25px;
+  letter-spacing: 2px;
+}
+
+.review {
+  font-size: 18px;
+  line-height: 1.8;
+  color: #8a7070;
+  margin-bottom: 35px;
+  min-height: 180px;
+}
+
+.customer {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.customer img {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.customer h4 {
+  font-size: 20px;
+  color: #3a2e33;
+  margin-bottom: 5px;
+}
+
+.customer span {
+  font-size: 1.2rem;
+  color: #8a7070;
+}
+
+/* ==========================
+   LARGE TABLET
+========================== */
+
+@media (max-width: 1100px) {
+
+  .testimonials-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .testimonials-container h2 {
+    font-size: 3rem;
+  }
+}
+
+/* ==========================
+   TABLET
+========================== */
+
+@media (max-width: 768px) {
+
+  .testimonials-section {
+    padding: 70px 5%;
+  }
+
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .testimonials-container h2 {
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+  }
+
+  .review {
+    min-height: auto;
+    font-size: 1.2rem;
+  }
+
+  .stars {
+    font-size: 1.6rem;
+  }
+}
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media (max-width: 480px) {
+
+  .testimonials-container h2 {
+    font-size: 2rem;
+  }
+
+  .testimonial-card {
+    padding: 25px;
+  }
+
+  .review {
+    font-size: 1rem;
+  }
+
+  .customer img {
+    width: 55px;
+    height: 55px;
+  }
+
+  .customer h4 {
+    font-size: 1.1rem;
+  }
+
+  .customer span {
+    font-size: 0.9rem;
+  }
+}

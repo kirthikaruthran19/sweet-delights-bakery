@@ -1,0 +1,728 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.hero {
+    min-height: 90vh;
+    background: #faf4f5;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+    padding: 120px 8%;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-badge {
+    display: inline-block;
+
+    padding: 10px 18px;
+
+    border-radius: 30px;
+
+    background: #fff;
+
+    color: #777;
+
+    font-family:
+        'DM Sans',
+        sans-serif;
+
+    margin-bottom: 25px;
+}
+
+.hero-content h1 {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1.1;
+    color: #35282d;
+    margin-bottom: 30px;
+}
+
+.hero-content p {
+    font-family:
+        'DM Sans',
+        sans-serif;
+
+    color: #8b7b82;
+
+    font-size: 20px;
+
+    line-height: 1.8;
+
+    max-width: 600px;
+
+    margin-bottom: 35px;
+}
+
+.order-btn1 {
+    padding: 18px 40px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background: #ec3b7b;
+
+    color: white;
+
+    font-size: 18px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: .3s;
+}
+
+.order-btn1:hover {
+    transform: translateY(-4px);
+
+    background: #ec3b7b;
+}
+
+.hero-image {
+    flex: 1;
+
+    position: relative;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    /* Important */
+}
+
+.slider-image {
+    width: 100%;
+    max-width: 750px;
+
+    height: 650px;
+
+    object-fit: cover;
+
+    border-radius: 10px;
+}
+
+.offer-tag {
+    position: absolute;
+
+    top: 20px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    background: #ec3b7b;
+    color: #fff;
+
+    padding: 18px 40px;
+
+    border-radius: 18px;
+
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+
+    white-space: nowrap;
+
+    box-shadow:
+        0 10px 25px rgba(236, 59, 123, 0.25);
+
+    z-index: 5;
+
+    animation: floatOffer 3s ease-in-out infinite;
+}
+
+@keyframes floatOffer {
+    0% {
+        transform: translateX(-50%) translateY(0);
+    }
+
+    50% {
+        transform: translateX(-50%) translateY(-8px);
+    }
+
+    100% {
+        transform: translateX(-50%) translateY(0);
+    }
+}
+
+/* Tablet */
+
+@media(max-width:1024px) {
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-content h1 {
+        font-size: 4rem;
+    }
+
+    .hero-content p {
+        margin: auto;
+        margin-bottom: 30px;
+    }
+
+    .hero-image {
+        margin-top: 60px;
+    }
+
+}
+
+/* Mobile */
+
+@media(max-width:768px) {
+
+    .hero {
+        padding: 50px 20px;
+    }
+
+    .hero-content h1 {
+        font-size: 2.8rem;
+    }
+
+    .hero-content p {
+        font-size: 1rem;
+    }
+
+    .offer-tag {
+        font-size: 1.2rem;
+
+        padding: 15px 20px;
+    }
+
+    .slider-image {
+        height: 400px;
+    }
+
+    .order-btn {
+        width: 100%;
+    }
+
+}
+
+/* cake section */
+
+.cakes-section {
+    padding: 80px 8% 40px;
+    background: #f3e9e9;
+}
+
+.cakes-section h2 {
+    text-align: center;
+
+    font-family:
+        'Plus Jakarta Sans',
+        sans-serif;
+
+    font-size: 40px;
+
+    font-weight: 700;
+
+    color: #35282d;
+
+    margin-bottom: 60px;
+}
+
+.cakes-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 35px;
+}
+
+.cake-card {
+    width: 100%;
+    background: #fff;
+
+    border-radius: 14px;
+
+    overflow: hidden;
+
+    transition: .35s;
+
+    box-shadow:
+        0 8px 25px rgba(0, 0, 0, .05);
+}
+
+.cake-card:hover {
+    transform: translateY(-10px);
+
+    box-shadow:
+        0 20px 40px rgba(0, 0, 0, .12);
+}
+
+.cake-card img {
+    width: 100%;
+    height: 250px;
+    display: block;
+    object-fit: cover;
+}
+
+.cake-info {
+    padding: 25px;
+}
+
+.cake-info h3 {
+    font-family:
+        'Plus Jakarta Sans',
+        sans-serif;
+
+    font-size: 20px;
+
+    color: #ec3b7b;
+
+    margin-bottom: 15px;
+}
+
+.cake-info p {
+    font-family:
+        'DM Sans',
+        sans-serif;
+
+    color: #8c767f;
+
+    line-height: 1.7;
+
+    margin-bottom: 20px;
+}
+
+.cake-info h4 {
+    color: #ec3b7b;
+
+    font-size: 20px;
+
+    font-weight: 700;
+
+    margin-bottom: 25px;
+}
+
+.cake-info button {
+    width: 100%;
+
+    border: none;
+
+    background: #ec3b7b;
+
+    color: #fff;
+
+    padding: 16px;
+
+    border-radius: 10px;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: .3s;
+}
+
+.cake-info button:hover {
+    background: #ec3b7b;
+}
+
+/* ==========================
+   TABLET
+========================== */
+
+@media (max-width:1024px) {
+
+    .cakes-section {
+        padding: 70px 5% 40px;
+    }
+
+    .cakes-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+
+    .cakes-section h2 {
+        font-size: 36px;
+        margin-bottom: 40px;
+    }
+
+    .cake-card img {
+        height: 220px;
+    }
+
+    .cake-info {
+        padding: 20px;
+    }
+
+    .cake-info h3 {
+        font-size: 22px;
+    }
+
+    .cake-info p {
+        font-size: 15px;
+    }
+
+    .cake-info h4 {
+        font-size: 22px;
+    }
+
+}
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media (max-width:768px) {
+
+    .cakes-section {
+        padding: 50px 20px 30px;
+    }
+
+    .cakes-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .cakes-section h2 {
+        font-size: 28px;
+        margin-bottom: 30px;
+    }
+
+    .cake-card {
+        max-width: 400px;
+        margin: auto;
+    }
+
+    .cake-card img {
+        height: 220px;
+    }
+
+    .cake-info {
+        padding: 18px;
+    }
+
+    .cake-info h3 {
+        font-size: 22px;
+        margin-bottom: 10px;
+    }
+
+    .cake-info p {
+        font-size: 14px;
+        line-height: 1.6;
+        margin-bottom: 15px;
+    }
+
+    .cake-info h4 {
+        font-size: 22px;
+        margin-bottom: 18px;
+    }
+
+    .cake-info button {
+        padding: 14px;
+        font-size: 14px;
+    }
+
+}
+
+/* ==========================
+   SMALL MOBILE
+========================== */
+
+@media (max-width:480px) {
+
+    .cakes-section {
+        padding: 40px 15px;
+    }
+
+    .cakes-section h2 {
+        font-size: 24px;
+    }
+
+    .cake-card img {
+        height: 200px;
+    }
+
+    .cake-info h3 {
+        font-size: 20px;
+    }
+
+    .cake-info h4 {
+        font-size: 20px;
+    }
+
+    .cake-info button {
+        font-size: 13px;
+        padding: 12px;
+    }
+
+}
+
+/* =========================
+   PASTRIES SECTION
+========================= */
+
+.pastries-section {
+    padding: 40px 8% 80px;
+    background: #f3e9e9;
+}
+
+.pastries-section h2 {
+    text-align: center;
+
+    font-family:
+        'Plus Jakarta Sans',
+        sans-serif;
+
+    font-size: 40px;
+
+    font-weight: 700;
+
+    color: #35282d;
+
+    margin-bottom: 60px;
+}
+
+.pastries-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 35px;
+}
+
+.pastry-card {
+    overflow: hidden;
+
+    border-radius: none;
+
+    transition: .4s;
+
+    cursor: pointer;
+}
+
+.pastry-card img {
+    width: 100%;
+
+    height: 250px;
+
+    object-fit: cover;
+
+    border-radius: none;
+
+    transition: .5s;
+}
+
+.pastry-card:hover img {
+    transform: scale(1.08);
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media(max-width:1024px) {
+
+    .pastries-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+    .pastries-section h2 {
+        font-size: 42px;
+    }
+
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:768px) {
+
+    .pastries-section {
+        padding: 70px 20px;
+    }
+
+    .pastries-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .pastries-section h2 {
+        font-size: 32px;
+    }
+
+    .pastry-card img {
+        height: 280px;
+    }
+
+}
+
+/* =========================
+   DELIVERY SECTION
+========================= */
+
+.delivery-section {
+    padding: 80px 8%;
+    background: #f8f3f3;
+}
+
+.delivery-card {
+    background: #f6bcd1;
+    border-radius: 12px;
+
+    max-width: 1280px;
+    margin: auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 80px;
+}
+
+.delivery-left {
+    flex: 1;
+}
+
+.delivery-left h2 {
+    font-size:30px;
+    font-weight: 600;
+    color: #382d31;
+    margin-bottom: 40px;
+}
+
+.delivery-list {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.delivery-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.delivery-item-icon {
+    font-size: 2rem;
+    color: #382d31;
+    flex-shrink: 0;
+}
+
+.delivery-item span {
+    font-size: 20px;
+    color: #382d31;
+    font-weight: 400;
+}
+
+.delivery-right {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.delivery-bike {
+    font-size: 10rem;
+    color: #382d31;
+}
+
+/* =========================
+   LAPTOP
+========================= */
+
+@media (max-width: 1200px) {
+
+    .delivery-card {
+        padding: 60px;
+    }
+
+    .delivery-left h2 {
+        font-size: 3rem;
+    }
+
+    .delivery-item span {
+        font-size: 1.5rem;
+    }
+
+    .delivery-bike {
+        font-size: 8rem;
+    }
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 768px) {
+
+    .delivery-card {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+        padding: 50px 30px;
+    }
+
+    .delivery-left h2 {
+        font-size: 2.4rem;
+        margin-bottom: 30px;
+    }
+
+    .delivery-item {
+        justify-content: center;
+    }
+
+    .delivery-item span {
+        font-size: 1.2rem;
+    }
+
+    .delivery-bike {
+        font-size: 7rem;
+    }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 480px) {
+
+    .delivery-section {
+        padding: 60px 20px;
+    }
+
+    .delivery-card {
+        padding: 35px 20px;
+    }
+
+    .delivery-left h2 {
+        font-size: 1.8rem;
+    }
+
+    .delivery-item {
+        gap: 12px;
+    }
+
+    .delivery-item-icon {
+        font-size: 1.2rem;
+    }
+
+    .delivery-item span {
+        font-size: 0.95rem;
+    }
+
+    .delivery-bike {
+        font-size: 5rem;
+    }
+}

@@ -1,0 +1,218 @@
+.my-orders-page {
+    min-height: 100vh;
+    padding: 120px 8% 80px;
+    background: #fdf8f8;
+}
+
+.my-orders-container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.my-orders-container h1 {
+    text-align: center;
+    font-size: 42px;
+    color: #ec3b7b;
+    margin-bottom: 10px;
+}
+
+.my-orders-container>p {
+    text-align: center;
+    color: #666;
+    margin-bottom: 50px;
+}
+
+.orders-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    align-items: stretch;
+}
+
+.order-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    background: #fff;
+    border-radius: 18px;
+    padding: 25px;
+    box-shadow:
+        0 8px 25px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+.order-info {
+    flex: 1;
+}
+
+.order-card:hover {
+    transform: translateY(-5px);
+}
+
+.order-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.order-header h3 {
+    color: #ec3b7b;
+    font-size: 18px;
+}
+
+.order-info p {
+    margin-bottom: 12px;
+    color: #444;
+    line-height: 1.5;
+}
+
+.status {
+    padding: 7px 14px;
+    border-radius: 25px;
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+}
+
+/* Pending */
+.status.pending {
+    background: linear-gradient(135deg, #fff7d6, #ffe58f);
+    color: #b7791f;
+    border: 1px solid #ffd666;
+}
+
+/* Confirmed */
+.status.confirmed {
+    background: linear-gradient(135deg, #d9f7e8, #95deba);
+    color: #109287;
+    border: 1px solid #5dd39e;
+}
+
+/* Preparing */
+.status.preparing {
+    background: linear-gradient(135deg, #dbeafe, #93c5fd);
+    color: #1d4ed8;
+    border: 1px solid #60a5fa;
+}
+
+/* Delivered */
+.status.delivered {
+    background: linear-gradient(135deg, #dcfce7, #86efac);
+    color: #15803d;
+    border: 1px solid #4ade80;
+}
+
+.empty-orders {
+    text-align: center;
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    font-size: 20px;
+    color: #888;
+    box-shadow:
+        0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+@media (max-width: 768px) {
+
+    .my-orders-page {
+        padding: 100px 5% 60px;
+    }
+
+    .my-orders-container h1 {
+        font-size: 32px;
+    }
+
+    .orders-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.invoice-btn {
+    margin-top: auto;
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    background: #eb3f83;
+    color: white;
+    cursor: pointer;
+}
+
+.invoice-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.invoice-modal {
+    background: white;
+    width: 90%;
+    max-width: 500px;
+    padding: 25px;
+    border-radius: 15px;
+    position: relative;
+}
+
+.close-invoice {
+    position: absolute;
+    right: 15px;
+    top: 15px;
+    border: none;
+    background: none;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.invoice-thanks {
+    margin-top: 20px;
+    text-align: center;
+    font-weight: 600;
+    color: #eb3f83;
+    font-size: 16px;
+}
+
+.download-invoice-btn {
+    width: 100%;
+    margin-top: 20px;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    background: #eb3f83;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.download-invoice-btn:hover {
+    opacity: 0.9;
+}
+
+.invoice-tagline {
+    text-align: center;
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 15px;
+    font-style: italic;
+}
+
+.invoice-modal h2 {
+    text-align: center;
+    color: #eb3f83;
+    margin-bottom: 5px;
+}
+
+.invoice-modal h3 {
+    text-align: center;
+    margin-bottom: 20px;
+}

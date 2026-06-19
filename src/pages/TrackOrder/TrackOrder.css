@@ -1,0 +1,138 @@
+.track-order-page {
+    padding: 120px 8% 80px;
+    background: #fdf7f7;
+    min-height: 100vh;
+}
+
+.track-order-container {
+    max-width: 700px;
+    margin: auto;
+    text-align: center;
+}
+
+.track-order-container h1 {
+    font-size: 42px;
+    color: #ec3b7b;
+    margin-bottom: 10px;
+}
+
+.track-order-container p {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.track-box {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.track-box input {
+    flex: 1;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+.track-box button {
+    background: #ec3b7b;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.order-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: left;
+    box-shadow: 0 10px 30px rgba(0,0,0,.08);
+}
+
+.order-card h2 {
+    color: #8b1e4f;
+    margin-bottom: 20px;
+}
+
+.order-card p {
+    margin-bottom: 15px;
+}
+
+.status {
+    margin-left: 10px;
+    padding: 6px 14px;
+    border-radius: 20px;
+    color: white;
+}
+
+.status.Pending {
+    background: orange;
+}
+
+.status.Confirmed {
+    background: #3498db;
+}
+
+.status.Preparing {
+    background: #9b59b6;
+}
+
+.status.Delivered {
+    background: #2ecc71;
+}
+
+.error-msg {
+    color: red;
+    margin-top: 20px;
+}
+
+@media(max-width:768px){
+
+    .track-box{
+        flex-direction:column;
+    }
+
+    .track-box button{
+        width:100%;
+    }
+}
+
+.status {
+    margin-left: 10px;
+    padding: 6px 14px;
+    border-radius: 20px;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.status.Pending {
+    background: #f39c12;
+}
+
+.status.Confirmed {
+    background: #3498db;
+}
+
+.status.Preparing {
+    background: #9b59b6;
+}
+
+.status.Delivered {
+    background: #27ae60;
+}
+
+.order-items-list {
+    margin-top: 10px;
+    margin-left: 20px;
+    padding-left: 10px;
+}
+
+.order-items-list li {
+    margin-bottom: 8px;
+    color: #444;
+    font-size: 16px;
+}

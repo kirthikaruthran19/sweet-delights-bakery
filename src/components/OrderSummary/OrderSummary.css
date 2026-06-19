@@ -1,0 +1,49 @@
+.order-summary{
+    background:#fff;
+
+    border-radius:18px;
+
+    padding:30px;
+
+    box-shadow:
+    0 5px 20px rgba(
+      0,0,0,.05
+    );
+}
+
+.order-summary h2{
+    margin-bottom:25px;
+
+    color:#332b2d;
+}
+
+.summary-row{
+    display:flex;
+
+    justify-content:
+    space-between;
+
+    margin-bottom:18px;
+
+    color:#6d5d5d;
+}
+
+.summary-total{
+    display:flex;
+
+    justify-content:
+    space-between;
+
+    margin-top:25px;
+
+    padding-top:20px;
+
+    border-top:
+    1px solid #ececec;
+
+    font-size:24px;
+
+    font-weight:700;
+
+    color:#ff4f8b;
+}

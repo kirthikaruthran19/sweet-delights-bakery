@@ -1,0 +1,550 @@
+/* ==========================
+   CAKE HERO SECTION
+========================== */
+
+.cake-hero {
+    background: #f8f3f3;
+    padding: 110px 8%;
+}
+
+.cake-hero-container {
+    max-width: 1600px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+}
+
+.cake-image-card {
+    overflow: hidden;
+}
+
+.cake-image-card img {
+    width: 100%;
+    height: 540px;
+    object-fit: cover;
+    display: block;
+
+    transition: all 0.5s ease;
+}
+
+.cake-image-card:hover img {
+    transform: scale(1.05);
+}
+
+/* ==========================
+   LAPTOP
+========================== */
+
+@media (max-width: 1200px) {
+
+    .cake-image-card img {
+        height: 450px;
+    }
+}
+
+/* ==========================
+   TABLET
+========================== */
+
+@media (max-width: 992px) {
+
+    .cake-hero-container {
+        gap: 25px;
+    }
+
+    .cake-image-card img {
+        height: 380px;
+    }
+}
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media (max-width: 768px) {
+
+    .cake-hero {
+        padding: 20px;
+    }
+
+    .cake-hero-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .cake-image-card img {
+        height: 280px;
+    }
+}
+
+/* ==========================
+   SMALL MOBILE
+========================== */
+
+@media (max-width: 480px) {
+
+    .cake-image-card img {
+        height: 220px;
+    }
+}
+
+/* ==========================
+   CAKE FLAVOURS
+========================== */
+
+.cake-flavours {
+    background: #f8f3f3;
+    padding: 80px 8%;
+}
+
+.cake-heading {
+    margin-bottom: 60px;
+}
+
+.cake-heading h2 {
+    font-size: 40px;
+    color: #ec3b7b;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.cake-heading p {
+    max-width: 850px;
+    font-size: 1.5rem;
+    line-height: 1.7;
+    color: #5d5050;
+}
+
+.cake-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 35px;
+}
+
+.cake-card {
+    background: #fff;
+    border: 1px solid #e7dddd;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s ease;
+}
+
+.cake-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.08);
+}
+
+.cake-card img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+}
+
+.cake-content {
+    padding: 25px;
+}
+
+.cake-content h3 {
+    color: #ec3b7b;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.cake-content p {
+    color: #8b7070;
+    line-height: 1.5;
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+.cake-content h4 {
+    color: #ec3b7b;
+    font-size: 20px;
+    margin-bottom: 25px;
+    font-weight: 700;
+}
+
+.cake-content button {
+    width: 100%;
+    padding: 16px;
+    border: none;
+    border-radius: 8px;
+    background: #ec3b7b;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.cake-content button:hover {
+    background: #d62f72;
+}
+
+.cake-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.add-cart-btn {
+    background: #ff4f8b;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.add-cart-btn:hover {
+    opacity: .9;
+}
+
+/* ==========================
+   TABLET
+========================== */
+
+@media (max-width: 1024px) {
+
+    .cake-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .cake-heading h2 {
+        font-size: 3rem;
+    }
+}
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media (max-width: 768px) {
+
+    .cake-flavours {
+        padding: 60px 20px;
+    }
+
+    .cake-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .cake-heading h2 {
+        font-size: 2.4rem;
+    }
+
+    .cake-heading p {
+        font-size: 1rem;
+    }
+
+    .cake-card img {
+        height: 260px;
+    }
+}
+
+/* ==========================
+   BOOK NOW MODAL
+========================== */
+
+.order-overlay{
+    position:fixed;
+    inset:0;
+
+    background:rgba(0,0,0,0.6);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    z-index:99999;
+}
+
+.order-modal{
+    width:100%;
+    max-width:700px;
+
+    background:#e9a0bf;
+
+    border-radius:20px;
+
+    padding:40px;
+
+    position:relative;
+
+    box-shadow:0 15px 40px rgba(0,0,0,0.25);
+}
+
+.order-modal h2{
+    text-align:center;
+    font-size:42px;
+    color:#ec3b7b;
+    margin-bottom:30px;
+}
+
+.order-modal form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.order-modal input,
+.order-modal select,
+.order-modal textarea{
+    width:100%;
+    padding:14px 16px;
+
+    border:none;
+    border-radius:8px;
+
+    font-size:16px;
+    outline:none;
+
+    background:#fff;
+}
+
+.order-modal textarea{
+    min-height:100px;
+    resize:none;
+}
+
+.special-options{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:15px;
+}
+
+.special-options label{
+    display:flex;
+    align-items:center;
+    gap:10px;
+
+    font-size:16px;
+    color:#35282d;
+}
+
+.special-options input[type="checkbox"]{
+    width:18px;
+    height:18px;
+}
+
+.submit-order{
+    width:100%;
+    padding:16px;
+
+    border:none;
+    border-radius:8px;
+
+    background:#ec3b7b;
+    color:#fff;
+
+    font-size:18px;
+    font-weight:600;
+
+    cursor:pointer;
+
+    margin-top:10px;
+}
+
+.submit-order:hover{
+    background:#d62f72;
+}
+
+.close-btn{
+    position:absolute;
+    top:15px;
+    right:20px;
+
+    background:none;
+    border:none;
+
+    font-size:30px;
+    cursor:pointer;
+
+    color:#35282d;
+}
+
+.close-btn:hover{
+    color:#ec3b7b;
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+    .order-modal{
+        padding:25px;
+    }
+
+    .order-modal h2{
+        font-size:30px;
+    }
+
+    .special-options{
+        grid-template-columns:1fr;
+    }
+}
+/* ==========================
+   SPECIAL EVENTS
+========================== */
+
+.special-events {
+    background: #f3e9e9;
+    padding: 100px 8%;
+}
+
+.special-events-container {
+    max-width: 1400px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+}
+
+.special-images {
+    display: flex;
+    gap: 20px;
+}
+
+.special-images img {
+    width: 50%;
+    height: 420px;
+    object-fit: cover;
+
+    border-radius: 8px;
+
+    transition: 0.4s ease;
+}
+
+.special-images img:hover {
+    transform: scale(1.03);
+}
+
+.event-badge {
+    display: inline-block;
+
+    background: #f5e8df;
+
+    color: #5a4545;
+
+    padding: 10px 18px;
+
+    border-radius: 25px;
+
+    font-size: 16px;
+
+    margin-bottom: 25px;
+}
+
+.special-content h2 {
+    font-size: 40px;
+    line-height: 1.2;
+    color: #35282d;
+
+    margin-bottom: 25px;
+}
+
+.special-content p {
+    font-size: 20px;
+    line-height: 1.8;
+    color: #8a7272;
+
+    margin-bottom: 35px;
+}
+
+.special-content ul {
+    list-style: none;
+    margin-bottom: 40px;
+}
+
+.special-content ul li {
+    font-size: 20px;
+    color: #35282d;
+
+    margin-bottom: 20px;
+}
+
+.book-now-btn {
+    padding: 18px 60px;
+
+    background: #ec3b7b;
+
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 20px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.book-now-btn:hover {
+    background: #d62f72;
+}
+
+/* ==========================
+   TABLET
+========================== */
+
+@media (max-width: 1024px) {
+
+    .special-events-container {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+
+    .special-content h2 {
+        font-size: 46px;
+    }
+
+    .special-content p {
+        font-size: 18px;
+    }
+
+    .special-content ul li {
+        font-size: 20px;
+    }
+}
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media (max-width: 768px) {
+
+    .special-events {
+        padding: 70px 20px;
+    }
+
+    .special-images {
+        flex-direction: column;
+    }
+
+    .special-images img {
+        width: 100%;
+        height: 300px;
+    }
+
+    .special-content h2 {
+        font-size: 34px;
+    }
+
+    .special-content p {
+        font-size: 16px;
+    }
+
+    .special-content ul li {
+        font-size: 17px;
+    }
+
+    .book-now-btn {
+        width: 100%;
+    }
+}

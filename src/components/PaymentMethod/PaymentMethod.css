@@ -1,0 +1,60 @@
+.payment-method{
+    margin-top:60px;
+    margin-bottom:80px;
+}
+
+.payment-card{
+    display:flex;
+
+    align-items:flex-start;
+
+    gap:20px;
+
+    padding:25px;
+
+    border:2px solid #f2c4d4;
+
+    border-radius:12px;
+
+    background:#fff;
+
+    cursor:pointer;
+
+    margin-bottom:25px;
+
+    transition:.3s;
+}
+
+.payment-card.active{
+    border-color:#ff4f8b;
+
+    background:#fff7fa;
+}
+
+.payment-card input{
+    width:24px;
+    height:24px;
+
+    accent-color:#ff4f8b;
+
+    margin-top:4px;
+}
+
+.payment-card h3{
+    font-size:26px;
+
+    margin-bottom:8px;
+
+    color:#332b2d;
+}
+
+.payment-card p{
+    color:#887474;
+}
+
+@media(max-width:768px){
+
+    .payment-card h3{
+        font-size:20px;
+    }
+}
