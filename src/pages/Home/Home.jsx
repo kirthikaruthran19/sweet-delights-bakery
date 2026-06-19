@@ -252,7 +252,7 @@ function Home() {
                     <div className="cake-card">
 
                         <img
-                            src="/src/assets/images/home/cake1.jpg"
+                            src={Cake1}
                             alt="Chocolate Truffle"
                         />
 
@@ -287,7 +287,7 @@ function Home() {
                     <div className="cake-card">
 
                         <img
-                            src="/src/assets/images/home/cake2.jpg"
+                            src={Cake2}
                             alt="Red Velvet"
                         />
 
@@ -322,7 +322,7 @@ function Home() {
                     <div className="cake-card">
 
                         <img
-                            src="/src/assets/images/home/cake3.jpg"
+                            src={Cake3}
                             alt="Black Forest"
                         />
 
@@ -357,7 +357,7 @@ function Home() {
                     <div className="cake-card">
 
                         <img
-                            src="/src/assets/images/home/cake4.jpg"
+                            src={Cake4}
                             alt="Pineapple"
                         />
 
